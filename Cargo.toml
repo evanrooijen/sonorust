@@ -1,0 +1,29 @@
+[package]
+name = "sonorust"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+hot = ["rune/hot"]
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+
+# Cargo does not inherit [patch.crates-io] from dependencies; keep these on the same URL and rev as `rune`.
+[patch.crates-io]
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+winit = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+
+[profile.rune-hot]
+inherits = "dev"
+debug = 0
+incremental = true
+
+[profile.rune-hot.package.png]
+opt-level = 3
+
+[profile.rune-hot.package.fdeflate]
+opt-level = 3
