@@ -8,6 +8,7 @@ hot = ["rune/hot"]
 
 [dependencies]
 rune = { git = "https://github.com/anomalyco/rune", rev = "e23340ab75ac31ac14a8ab2dd4d269946a10b12a" }
+sonos-sdk = "0.15.0"
 
 # Cargo does not inherit [patch.crates-io] from dependencies; keep these on the same URL and rev as `rune`.
 [patch.crates-io]
