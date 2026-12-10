@@ -15,7 +15,7 @@ Edit `src/view.rs` to see live updates. Struct/state or signature changes automa
 ```sh
 rune check
 cargo test
-cargo run -- --snap preview.png --scene on
+cargo run -- --snap preview.png
 ```
 
 ## Rune pin
