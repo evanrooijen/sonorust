@@ -1,5 +1,6 @@
 #![forbid(unsafe_code)]
 
+mod ui;
 mod view;
 
 use rune::{App, AppSpec, Chrome, Image, ImageCache};
